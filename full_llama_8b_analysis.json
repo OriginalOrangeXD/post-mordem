@@ -1,0 +1,3185 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-29T16:49:17.607700",
+    "total_analyzed": 197,
+    "model_used": "meta-llama/llama-3.1-8b-instruct",
+    "service": "openrouter",
+    "statistics": {
+      "analyzed": 197,
+      "cached": 193,
+      "openrouter_calls": 0,
+      "fallback_calls": 0,
+      "failed": 4,
+      "openrouter_errors": 0,
+      "total_tokens_used": 0,
+      "estimated_cost": 0.0
+    },
+    "schema": {
+      "root_cause": [
+        "deploy/config",
+        "capacity/traffic",
+        "dependency/third_party",
+        "infra/network",
+        "infra/storage",
+        "application_bug",
+        "security",
+        "operational_error",
+        "other"
+      ],
+      "impact_type": [
+        "full_outage",
+        "partial_outage",
+        "degraded_performance",
+        "data_loss_or_corruption",
+        "increased_error_rate",
+        "other"
+      ],
+      "detection_method": [
+        "automated_alerting",
+        "customer_reports",
+        "internal_user_reports",
+        "manual_checks",
+        "other"
+      ],
+      "mitigation_type": [
+        "rollback",
+        "config_change",
+        "scale_up",
+        "feature_flag_toggle",
+        "hotfix_deploy",
+        "failover",
+        "other"
+      ]
+    }
+  },
+  "results": [
+    {
+      "url": "https://allegro.tech/2018/08/postmortem-why-allegro-went-down.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.573102",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "manual_checks",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211006135542/https://blog.cloudflare.com/todays-outage-post-mortem-82515/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.573902",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 30,
+        "detection_method": "internal_user_reports",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211016040522/https://blog.cloudflare.com/cloudflare-outage-on-july-17-2020/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.574173",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 35,
+        "detection_method": "manual_checks",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20221112015610/https://blog.cloudflare.com/partial-cloudflare-outage-on-october-25-2022/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.574501",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 87,
+        "detection_method": "customer_reports",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220621124002/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.574784",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 75,
+        "detection_method": "internal_user_reports",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.datadoghq.com/blog/2020-09-25-infrastructure-connectivity-issue/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.575010",
+      "analysis": {
+        "root_cause": "infra/network",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 11,
+        "detection_method": "internal_user_reports",
+        "mitigation_type": "failover"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://enomstatus.com/incidents/03q064h6rb7x",
+      "success": false,
+      "cached": false,
+      "analysis_timestamp": "2025-11-29T16:49:17.575191",
+      "analysis": null,
+      "method": null,
+      "error": "No text content extracted from HTML",
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211201033341/https://codeascraft.com/2012/01/23/solr-bittorrent-index-replication/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.577144",
+      "analysis": {
+        "root_cause": "infra/network",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "internal_user_reports",
+        "mitigation_type": "failover"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.577421",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.thousandeyes.com/facebook-outage-deep-dive/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.577783",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20250314111052/https://hacks.mozilla.org/2022/02/retrospective-and-technical-details-on-the-recent-firefox-outage/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.577958",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://gocardless.com/blog/incident-review-api-and-dashboard-outage-on-10th-october/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578110",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 50,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578264",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incident/compute/16007",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578410",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 18,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://googleblog.blogspot.com/2014/01/todays-outage-for-several-google.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578560",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 25,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20151008061104/http://code.google.com/p/chromium/issues/detail?id=165171",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578703",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://googleblog.blogspot.com/2009/01/this-site-may-harm-your-computer-on.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578845",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 40,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incident/compute/17007#5659118702428160",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.578987",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 22,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incident/storage/19002",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579130",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incident/cloud-networking/19009",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579274",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 19,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/1xkAB1KmLrh5g3v9ZEZ7",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579412",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 44,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/6PM5mNd43NbMqjCZ5REh",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579553",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 53,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/vLsxuKoRvykNHW3nnhsJ",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579686",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 32,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.heroku.com/incidents/1091",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579815",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.heroku.com/how-i-broke-git-push-heroku-main",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.579955",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20201101133510/https://keepthescore.co/blog/posts/deleting_the_production_database/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.580081",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": 5,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/update-on-azure-storage-service-interruption/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.580224",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 5,
+        "detection_method": "customer_reports",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.npmjs.org/post/74949623024/2014-01-28-outage-postmortem.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.580358",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20210226170650/https://indyweek.com/news/archives/human-error-caused-owasa-fluoride-overdose-owasa-sorry/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.580651",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": 15,
+        "detection_method": "customer_reports",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.pagerduty.com/incidents/vbp7ht2647l8",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.581306",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://razorpay.com/blog/day-of-rds-multi-az-failover/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.581484",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "data_loss_or_corruption",
+        "time_to_recover_minutes": 20,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.rust-lang.org/inside-rust/2023/02/08/dns-outage-portmortem.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.581658",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.rust-lang.org/inside-rust/2023/07/21/crates-io-postmortem.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.581794",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20201020103424/https://stackstatus.net/post/96025967369/outage-post-mortem-august-25th-2014",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.581931",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": 6,
+        "detection_method": "other",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.sentry.io/2016/06/14/security-incident-june-12-2016",
+      "success": false,
+      "cached": false,
+      "analysis_timestamp": "2025-11-29T16:49:17.582073",
+      "analysis": null,
+      "method": null,
+      "error": "No text content extracted from HTML",
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.traviscistatus.com/incidents/khzk8bg4p9sy",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.582574",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 15,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20221220114914/https://blog.travis-ci.com/2016-09-30-the-day-we-deleted-our-vm-images/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.582859",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 90,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.traviscistatus.com/incidents/sxrh0l46czqn",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583033",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 120,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.traviscistatus.com/incidents/z2b3lz2kwcfp",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583166",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "hotfix_deploy"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/604f423be90e077fdf88493f/Boeing_737-8K5_G-TAWG_04-21.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583292",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.turso.tech/incident-2023-12-04-data-leak-and-loss-in-some-free-tier-databases-7cba5bc7",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583431",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.thousandeyes.com/steam-outage-monitor-data-center-connectivity/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583572",
+      "analysis": {
+        "root_cause": "infra/network",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/2329B7/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583732",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 4,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "failover"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/67457/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.583896",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "data_loss_or_corruption",
+        "time_to_recover_minutes": 480,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/4372T8/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.584085",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/html/rfc789.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.584280",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 1,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211015231917/https://blog.cloudflare.com/a-byzantine-failure-in-the-real-world/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.584420",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 33,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/blog/2106-january-28th-incident-report",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.584558",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 7,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incident/compute/15056#5719570367119360",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.584746",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/fmEL9i2fArADKawkZAa2",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.584885",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 8,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.pythonanywhere.com/189/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585090",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 45,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.forbes.com/forbes/2000/1113/6613068a.html#6d1bdc036162",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585216",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=msXRFJ2ar_E",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585340",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.github.com/2018-10-30-oct21-post-incident-analysis/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585465",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 14,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://gocardless.com/blog/zero-downtime-postgres-migrations-the-hard-parts/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585593",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 56,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incident/compute/17003#5660850647990272",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585728",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 8,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/eo76pxZiDgWVz4z3kmUv",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.585861",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 20,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.586178",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 6,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.henricodolfing.com/2019/06/project-failure-case-study-knight-capital.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.586310",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 45,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20210306015541/https://digital.ai/catalyst-blog/subversion-sha1-collision-problem-statement-prevention-and-remediation-options",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.586450",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/blog/summary-of-windows-azure-service-disruption-on-feb-29th-2012/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.586594",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 75,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211104160742/https://blog.cloudflare.com/how-and-why-the-leap-second-affected-cloudflare-dns/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.586732",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 90,
+        "detection_method": "customer_reports",
+        "mitigation_type": "hotfix_deploy"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.52",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.586869",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220427012208/https://lkml.org/lkml/2009/1/2/373",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587006",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220320100036/https://lkml.org/lkml/2012/7/1/203",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587130",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "hotfix_deploy"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20250303152906/https://hacks.mozilla.org/2019/07/add-ons-outage-post-mortem-result/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587252",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 720,
+        "detection_method": "other",
+        "mitigation_type": "hotfix_deploy"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20250408175304/https://hacks.mozilla.org/2019/05/technical-details-on-the-recent-firefox-add-on-outage/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587380",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 1440,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.blog/2021-12-01-github-availability-report-november-2021/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587508",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 2,
+        "detection_method": "customer_reports",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.heroku.com/incidents/2558",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587634",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://allegro.tech/2015/01/allegro-cast-post-mortem.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587754",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211204232004/https://allegro.pl/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587873",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/41926/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.587994",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220403060108/https://status.aws.amazon.com/s3-20080720.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588113",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/65648/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588238",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 660,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/680342/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588360",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 20,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/680587/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588483",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/5467D2/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588607",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/11201/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588726",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/message/12721/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588845",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.atlassian.com/engineering/post-incident-review-april-2022-outage",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.588968",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 2880,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220529044310/https://m.signalvnoise.com/postmortem-on-the-read-only-outage-of-basecamp-on-november-9th-2018/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589100",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220530044506/https://m.signalvnoise.com/update-on-basecamp-3-being-stuck-in-read-only-as-of-nov-8-922am-cst/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589226",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.bbc.co.uk/blogs/internet/entries/a37b0470-47d4-3991-82bb-a7d5b8803771",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589349",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20210421222929/https://status.bintray.com/incidents/w4dfr0rpznkt",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589468",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.bitly.com/post/85260908544/more-detail",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589587",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.browserstack.com/attack-and-downtime-on-9-November",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589707",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://building.buildkite.com/outage-post-mortem-for-august-23rd-82b619a3679b",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589829",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 11,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20230504222953/https://www.bungie.net/en/News/Article/48723",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.589949",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://circleci.statuspage.io/incidents/hr0mm9xmm3x6",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590072",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 2,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590192",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 202313,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211029020126/https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590313",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 47,
+        "detection_method": "customer_reports",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211006055154/https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590437",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 27,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.datadoghq.com/blog/2023-03-08-multiregion-infrastructure-connectivity-issue/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590560",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blogs.dropbox.com/tech/2014/01/outage-post-mortem/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590671",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.duo.com/incidents/4w07bmvnt359",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590787",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 7,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220430011642/https://www.epicgames.com/fortnite/en-US/news/postmortem-of-service-outage-at-3-4m-ccu",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.590910",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20120829114850/https://www.around.com/ariane.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591040",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.elastic.co/blog/elastic-cloud-january-18-2019-incident-report",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591166",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.elastic.co/blog/elastic-cloud-incident-report-feburary-4-2019",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591294",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 20,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://eslint.org/blog/2018/07/postmortem-for-malicious-package-publishes",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591567",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": 2,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.fastly.com/blog/summary-of-june-8-outage",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591704",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 49,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220704223244/https://flowdock-resources.s3.amazonaws.com/legal/Flowdock-RCA-For-Incident-On-2020-04-21.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591830",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20230602082218/https://news.ycombinator.com/item?id=1769761",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.591968",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 720,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://wiki.gentoo.org/wiki/Github/2018-06-28",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592100",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://githubengineering.com/ddos-incident-report/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592229",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1ScqXAdb6BjhsDzCo3qdPYbt1uULzgZqPO8zHeHHarS0/preview?sle=true&hl=en&forcehl=1#heading=h.dfbilqgnc5sf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592358",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220127094354/https://news.ycombinator.com/item?id=8003601",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592485",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 10,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=13537052",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592615",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://gist.github.com/jomo/2bae3821acb433d0446d",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592746",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/X8SNkK2BPyCrc1sveeiu",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.592907",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": 12,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.google.com/appsstatus/dashboard/incidents/k71P8nHp32hgcMSsC3mR",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593092",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 25,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.cloud.google.com/incidents/mREMLwZFe3FuLLn3zfTw",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593267",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 300,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.gps.gov/governance/advisory/meetings/2014-06/beutler1.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593397",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20201108122248/https://www.bloomberg.com/opinion/articles/2015-09-16/how-healthcare-gov-went-so-so-wrong",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593532",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.heroku.com/incidents/642?postmortem",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593675",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.heroku.com/incidents/1042",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593809",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://engineering.heroku.com/blogs/2017-02-15-filesystem-corruption-on-heroku-dynos/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.593964",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.heroku.com/april-2022-incident-review",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594104",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.heroku.com/incidents/2451",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594237",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20210813020247/https://brew.sh/2018/08/05/security-incident-disclosure/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594374",
+      "analysis": {
+        "root_cause": "dependency/third_party",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.honeycomb.io/blog/incident-resolution-september-retrospective/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594510",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 5,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.honeycomb.io/blog/incident-review-designed-failing/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594644",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 540,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.honeycomb.io/incidents/fzw6hqjx5t4f",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594783",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.honeycomb.io/incidents/jwhrxcs5zr06",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.594970",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.honeycomb.io/blog/incident-review-shepherd-cache-delays/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595118",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 15,
+        "detection_method": "customer_reports",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.honeycomb.io/blog/incident-review-what-comes-up-must-first-go-down/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595249",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220124104632/https://cercind.gov.in/2012/orders/Final_Report_Grid_Disturbance.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595376",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.honeycomb.io/wp-content/uploads/2023/08/Incident-Review-What-Comes-Up-Must-First-Go-Down.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595509",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://incident.io/blog/intermittent-downtime",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595638",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 13,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211124170124/https://medium.com/making-instapaper/instapaper-outage-cause-recovery-3c32a7e9cc5f",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595767",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 5,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "failover"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20241105190743/http://42gems.com/blog/?p=735",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.595894",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20240911020547/https://blog.instapaper.com/post/157027537441",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596019",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220528044329/https://www.joyent.com/blog/manta-postmortem-7-27-2015",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596150",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220406095752/https://www.joyent.com/blog/postmortem-for-outage-of-us-east-1-may-27-2014",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596268",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 20,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=30jNsCVLpAE",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596407",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20170728131458/https://kickstarter.engineering/the-day-the-replication-died-e543ba45f262",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596537",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.launchdarkly.com/incidents/yltrp45vtxm2",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596674",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://regmedia.co.uk/2017/02/23/kcl_external_review.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.596897",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.mailgun.com/incidents/p9nxxql8g9rh",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.597336",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://mailchimp.com/what-we-learned-from-the-recent-mandrill-outage/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.597544",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 2880,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20160426163728/https://medium.com/medium-eng/the-curious-case-of-disappearing-polish-s-fa398313d4df",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.597709",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 201510,
+        "detection_method": "other",
+        "mitigation_type": "hotfix_deploy"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20230927050430/https://metrist.io/blog/how-we-found-azures-unannounced-breaking-change/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.597924",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.doneyles.com/LM/Tales.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.598112",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 2,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://space.stackexchange.com/a/20241",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.598275",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://spectrum.ieee.org/aerospace/robotic-exploration/why-the-mars-probe-went-off-course",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.598423",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 15,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20161230103247/https://research.microsoft.com/en-us/um/people/mbj/Mars_Pathfinder/Authoritative_Account.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.598574",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 1080,
+        "detection_method": "other",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.okta.com/blog/2022/03/oktas-investigation-of-the-january-2022-compromise/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.598735",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": 1440,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www3.epa.gov/region1/npdes/merrimackstation/pdfs/ar/AR-1165.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599057",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20240426015133/https://openai.com/blog/march-20-chatgpt-outage",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599179",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20211019062735/https://www.pagerduty.com/blog/outage-post-mortem-april-13-2013/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599277",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 18,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20220906003007/https://www.pagerduty.com/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599359",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 15,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.pagerduty.com/incidents/70m30bh7qfmx",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599432",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://paritytech.io/the-multi-sig-hack-a-postmortem/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599500",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20221226010429/https://hackingdistributed.com/2017/07/22/deep-dive-parity-bug/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599568",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "hotfix_deploy"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20201202234639/https://medium.com/@florian_7764/technical-post-mortem-of-the-august-incident-82ab4c3d6547",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599634",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 240,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20221029203405/https://www.reddit.com/r/announcements/comments/4y0m56/why_reddit_was_down_on_aug_11/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599705",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20230727225235/https://www.reddit.com/r/RedditEng/comments/11xx5o0/you_broke_reddit_the_piday_outage/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599770",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 2,
+        "detection_method": "customer_reports",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://help.salesforce.com/apex/HTViewSolution?urlname=Root-Cause-Message-for-Disruption-of-Service-on-NA14-May-2016&language=en_US",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599840",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.roblox.com/2022/01/roblox-return-to-service-10-28-10-31-2021/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.599908",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 10,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.sentry.io/2015/07/23/transaction-id-wraparound-in-postgres",
+      "success": false,
+      "cached": false,
+      "analysis_timestamp": "2025-11-29T16:49:17.599969",
+      "analysis": null,
+      "method": null,
+      "error": "No text content extracted from HTML",
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://help.salesforce.com/s/articleView?id=000396429&type=1",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600132",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "http://web.archive.org/web/20160610080136/https://www.scribd.com/doc/309574927/ShapeShift-Post-Mortem-Public",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600217",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://blog.skyliner.io/post-mortem-outages-on-1-19-17-and-1-23-17-3f65cc6f693e",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600287",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20190811214903/http://moneyandstate.com:80/looting-of-the-fox/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600363",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "full_outage",
+        "time_to_recover_minutes": 30,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://slack.engineering/slacks-outage-on-january-4th-2021/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600432",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 9,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20181208123409/https://slackhq.com/this-was-not-normal-really",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600493",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 14,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://slack.engineering/slacks-incident-on-2-22-22/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600555",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 14,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://labs.spotify.com/2013/06/04/incident-management-at-spotify/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600616",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20210818034431/https://medium.com/square-corner-blog/incident-summary-2017-03-16-2f65be39297",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600679",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 15,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.stackdriver.com/post-mortem-october-23-stackdriver-outage/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600745",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.stackdriver.com/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600849",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "http://web.archive.org/web/20150404235419/https://stackstatus.net/post/115305251014/outage-postmortem-march-31-2015",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.600955",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 6,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "http://web.archive.org/web/20160720200842/https://stackstatus.net/post/147710624694/outage-postmortem-july-20-2016",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601033",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 34,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "http://web.archive.org/web/20170130231315/https://stackstatus.net/post/156407746074/outage-postmortem-january-24-2017",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601094",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": 5,
+        "detection_method": "other",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://meta.stackoverflow.com/q/340960/2422776",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601153",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "partial_outage",
+        "time_to_recover_minutes": 1440,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://engineering.strava.com/the-upload-outage-of-july-29-2014/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601213",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://support.stripe.com/questions/outage-postmortem-2015-10-08-utc",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601272",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.pri.org/stories/2012-02-23/new-clues-emerge-centuries-old-swedish-shipwreck",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601331",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://mail.tarsnap.com/tarsnap-announce/msg00035.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601391",
+      "analysis": {
+        "root_cause": "dependency/third_party",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 85,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://tech.trivago.com/2021/10/05/postmortem-removing-all-users-from-github.com/trivago/",
+      "success": false,
+      "cached": false,
+      "analysis_timestamp": "2025-11-29T16:49:17.601451",
+      "analysis": null,
+      "method": null,
+      "error": "No text content extracted from HTML",
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://www.twilio.com/blog/2013/07/billing-incident-post-mortem-breakdown-analysis-and-root-cause.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601553",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 1440,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://status.twilio.com/incidents/wdrlk4qps0z1",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601625",
+      "analysis": {
+        "root_cause": "dependency/third_party",
+        "impact_type": "other",
+        "time_to_recover_minutes": 120,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/valvesoftware/steam-for-linux/issues/3671",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601689",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20170202055452/https://www.businessinsider.com.au/a-fire-in-a-telstra-exchange-is-causing-flight-delays-and-network-outages-2017-2",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601749",
+      "analysis": {
+        "root_cause": "infra/network",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 45,
+        "detection_method": "customer_reports",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://aws.amazon.com/premiumsupport/technology/pes/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601821",
+      "analysis": {
+        "root_cause": "infra/network",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "customer_reports",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20201018145502/http://yellerapp.com/posts/2014-08-04-postmortem1.html",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601879",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": 420,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20230329091806/https://postmortems.info/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601938",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "increased_error_rate",
+        "time_to_recover_minutes": 4380,
+        "detection_method": "customer_reports",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/macintux/Service-postmortems",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.601998",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://llis.nasa.gov/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602094",
+      "analysis": {
+        "root_cause": "other",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20190914025003/http://www.availabilitydigest.com:80/articles.htm",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602152",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": 1920,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://sreweekly.com",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602210",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "rollback"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/lorin/major-incidents",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602266",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "degraded_performance",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/snakescott/awesome-tech-postmortems",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602325",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "config_change"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/icco/postmortems",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602399",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://github.com/dastergon/postmortem-templates",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602501",
+      "analysis": {
+        "root_cause": "deploy/config",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "automated_alerting",
+        "mitigation_type": "feature_flag_toggle"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://web.archive.org/web/20190101075846/http://autopsy.io/",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602609",
+      "analysis": {
+        "root_cause": "capacity/traffic",
+        "impact_type": "other",
+        "time_to_recover_minutes": 15,
+        "detection_method": "customer_reports",
+        "mitigation_type": "scale_up"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    },
+    {
+      "url": "https://stuff.mit.edu/afs/athena/course/2/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf",
+      "success": true,
+      "cached": true,
+      "analysis_timestamp": "2025-11-29T16:49:17.602712",
+      "analysis": {
+        "root_cause": "application_bug",
+        "impact_type": "other",
+        "time_to_recover_minutes": null,
+        "detection_method": "other",
+        "mitigation_type": "other"
+      },
+      "method": "cached",
+      "error": null,
+      "model_used": "meta-llama/llama-3.1-8b-instruct"
+    }
+  ]
+}
